@@ -1,0 +1,9 @@
+【Orbsを無限に取得できます】 Discordのクエストを全てクリアすることができます
+
+ゲームプレイによるクエストはブラウザではなくアプリ内のみ可能。
+
+※settings.jsonにてDANGEROUS_ENABLE_DEVTOOLS_ONLY_ENABLE_IF_YOU_KNOW_WHAT_YOURE_DOING": trueにする
+
+(開発タブでペーストできない場合はallow pastingと入力することで突破できる)
+
+全自動で無限のOrbsを手に入れましょう！
